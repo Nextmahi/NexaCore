@@ -1,0 +1,8 @@
+faster-whisper
+numpy
+Pillow
+PyAutoGUI
+pycaw
+pyttsx3
+screen-brightness-control
+sounddevice
